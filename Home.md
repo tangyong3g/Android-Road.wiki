@@ -8,4 +8,6 @@ Welcome to the Android-Demo wiki!
 
      2015/08/
 
-     change project to many module it's more convinent to compile . it will change to Android basic , Open Gl . Libgdx , Component , OpenSource .so it's can be compile by itself. 
+     change project to many module it's more convenient to compile .
+     it will change to Android basic , Open Gl . Libgdx , Component , Open Source . 
+     so it's can be compiled by itself.
