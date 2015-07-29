@@ -8,6 +8,5 @@ Welcome to the Android-Demo wiki!
 
      2015/08/
 
-     change project to many module it's more convenient to compile .
-     it will change to Android basic , Open Gl . Libgdx , Component , Open Source . 
-     so it's can be compiled by itself.
+     会把项目分成多个模块来开发，分别是AndoridBasic , OpenGL,Libgdx,COmponent,OpenSource , ShellEngine 。
+     项目内容太多以至于编译用的时间太久了，单独开来有利于项目编译来节省时间。
