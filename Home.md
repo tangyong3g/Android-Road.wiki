@@ -10,3 +10,8 @@ Welcome to the Android-Demo wiki!
 
      会把项目分成多个模块来开发，分别是AndoridBasic , OpenGL,Libgdx,COmponent,OpenSource , ShellEngine 。
      项目内容太多以至于编译用的时间太久了，单独开来有利于项目编译来节省时间。
+
+
+     2015/09
+
+     要解决配置多个项的问题，启动以及加载View。
