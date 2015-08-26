@@ -18,4 +18,5 @@ Welcome to the Android-Demo wiki!
 
      2015/08/27
      AppComActivity的问题并没有得到解决也不知道为何会一直死掉。会重新创建一个新的工程作为框架工程处理。
-
+     ID:  da9e96d60bdb85b07641aefa3148abede232fc7b
+   
