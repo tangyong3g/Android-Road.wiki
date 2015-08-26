@@ -15,3 +15,7 @@ Welcome to the Android-Demo wiki!
      2015/09
 
      要解决配置多个项的问题，启动以及加载View。
+
+     2015/08/27
+     AppComActivity的问题并没有得到解决也不知道为何会一直死掉。会重新创建一个新的工程作为框架工程处理。
+
