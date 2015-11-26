@@ -25,8 +25,8 @@ Welcome to the Android-Demo wiki!
      2015/11
 
      重新发布到Googleplay 上面去，但是现在问题如下： 
-
-   　1: DemoStart接入项目之中，更好的模块化,不需要的内容减少先，降低包体的大小。
+   　DemoStart接入项目之中，更好的模块化,不需要的内容减少先，降低包体的大小。
+     支持多语言，中，英，繁体。
 　　
 
  
