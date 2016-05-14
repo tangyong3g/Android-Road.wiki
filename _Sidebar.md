@@ -1,6 +1,6 @@
 # Tab Content
 
-*  [[## Android Basic |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
+*  [[Android Basic |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
     * Animation
     * Attribute Animation
     * MemoInfo
