@@ -2,11 +2,14 @@
 
 *  [[Android Basic |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
     * Animation
+    * Attribute Animation
     * MemoInfo
         * Memory Testing
     * Graphic
         * Blending
         * Blur
+        * Graphic Double Cache
+        * View save
     * Thread
         * Looper
         * Handler
@@ -26,13 +29,10 @@
     * bitmap
     * Handler
     * layout
-    * viewSave
     * List
     * DisplayMetrics
     * WallpaperManager
     * cache
-    * beleding
-    * AttributeAnimation
     * ConcurrentModificationException
     * AnsyTask
     * DeviceInfo
