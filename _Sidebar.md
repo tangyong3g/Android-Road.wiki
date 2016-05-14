@@ -3,12 +3,14 @@
 *  [[Android Basic |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
     * Animation
     * MemoInfo
+        *Memory Testing
     * Graphic
         * Blending
         * Blur
-        * 
     * Thread
-        * 
+        * Looper
+        * Handler
+        * ThreadPool
     * Net Work
         * 
     * SurfaceView
