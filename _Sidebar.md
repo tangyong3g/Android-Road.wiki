@@ -29,6 +29,7 @@
     * fragment
     * Best practice for perfomance threads
     * device basic information
+    * net Work
 *  [[OpenGL ES |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Libgdx |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Component |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
