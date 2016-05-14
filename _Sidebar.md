@@ -10,6 +10,7 @@
         * Blur
         * Graphic Double Cache
         * View save
+        * Canvas
     * Thread
         * Looper
         * Handler
@@ -17,19 +18,7 @@
     * Net Work
         * okHttp
         * Volley
-    * SurfaceView
-    * FullScreen
-    * Looper
-    * Animation
-    * Meminfo
-    * powerConnected
-    * graphic
-    * canvas
-    * blending
-    * bitmap
-    * Handler
-    * layout
-    * List
+    * Basic Component
     * DisplayMetrics
     * WallpaperManager
     * cache
