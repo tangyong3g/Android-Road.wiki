@@ -1,9 +1,5 @@
 
-* 怎么样定义一个设备。
-* 做用户分析的时候，如何处理高于Android M版本23+的机器，并且不要加入的权限。
-
-
-	 ## AndroidID
+	 ##AndroidID
 
 		### 定义
 			* A 64-bit number (as a hex string) that is randomly.generated when the user first sets up the device and should remain,constant for the lifetime of the user's device. 
@@ -112,20 +108,4 @@ https://developer.android.com/training/articles/user-data-permissions.html#versi
 https://developers.google.com/instance-id/#instance_id_lifecycle
 
 
-
-Determine the device your instance is running on
-
-In this case, you need a unique identifier to determine which device the instance of your app is running on.
-Applications may have device-specific preferences or messaging (e.g., saving a device-specific playlist for a user in the cloud so that they can have a different playlist for their car and at home). A common solution is to leverage device identifiers such as Device IMEI, but this requires the Device ID and call information permission group (PHONE in M+). It also uses an identifier which cannot be reset and is shared across all apps.
-There are two alternatives to using these types of identifiers:
-
-	1. Use the com.google.android.gms.iid InstanceID API. getInstance(Context context).getID() will return a unique device identifier for your application instance. The result is an app instance scoped identifier that can be used as a key when storing information about the app and is reset if the user re-installs the app.
-	2. Create your own identifier that’s scoped to your app’s storage using basic system functions like randomUUID().
-
-
-
-
-Create a unique identifier for advertising or user analyticsIn this case, you need a unique identifier for building a profile for users who are not signed in to your app (e.g., for ads targeting or measuring conversions).
-Building a profile for advertising and user analytics sometimes requires an identifier that is shared across other applications. Common solutions for this involve leveraging device identifiers such as Device IMEI, which requires the Device ID and call information permission group (PHONE in API level 23+) and cannot be reset by the user. In any of these cases, in addition to using a non-resettable identifier and requesting a permission that might seem unusual to users, you will also be in violation of the Play Developer Program Policies.
-Unfortunately, in these cases using the com.google.android.gms.iid InstanceID API or system functions to create an app-scoped ID are not appropriate solutions because the ID may need to be shared across apps. An alternative solution is to use the Advertising Identifier available from the AdvertisingIdClient.Info class via the getId() method. You can create an AdvertisingIdClient.Info object using thegetAdvertisingIdInfo(Context) method and call the getId() method to use the identifier. Note that this method is blocking, so you should not call it from the main thread; a detailed explanation of this method is available here.
 
