@@ -30,7 +30,7 @@
 			WifiManager得到连接-到到wifiInfo --得到Address
 
 		权限
-			android.permission.LOCAL_MAC_ADDRESS
+			android.permission.ACCESS_WIFI_STATE
 
 		其它 
 			 默认值  02:00:00:00:00:00
