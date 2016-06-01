@@ -112,4 +112,8 @@ https://developer.android.com/training/articles/user-data-permissions.html#versi
 https://developers.google.com/instance-id/#instance_id_lifecycle
 
 
+Demo:
+https://github.com/tangyong3g/Android-Road.git  basic-->Unique
+
+
 
