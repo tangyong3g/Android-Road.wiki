@@ -1,5 +1,5 @@
 
-	 ##AndroidID
+	 ## AndroidID
 
 		### 定义
 			* A 64-bit number (as a hex string) that is randomly.generated when the user first sets up the device and should remain,constant for the lifetime of the user's device. 
