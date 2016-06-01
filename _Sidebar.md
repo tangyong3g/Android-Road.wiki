@@ -19,7 +19,7 @@
         * okHttp
         * Volley
     * Basic Component
-        * Unique
+        * [Unique For Android ](https://github.com/tangyong3g/Android-Road/wiki/Unique-Identify-for-Android)
     * DisplayMetrics
     * WallpaperManager
     * cache
