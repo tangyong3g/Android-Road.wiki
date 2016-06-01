@@ -102,7 +102,7 @@
 
 
 
-## 参考资料: 
+##参考资料: 
 
 https://developer.android.com/training/articles/user-data-permissions.html#version_specific_details_permissions_in_m
 https://developers.google.com/instance-id/#instance_id_lifecycle
