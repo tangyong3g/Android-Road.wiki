@@ -43,3 +43,11 @@
     </fragment>
 
 </LinearLayout>
+
+
+### 实现Fragment和Activity的通信
+
+在Framment中定义好接口，在Activity中去实现，当frament onAttach 拿到Activity里面的接口转化。完成利用接口引用可以完成信息从Fragment到Activity。
+
+
+
