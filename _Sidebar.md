@@ -20,6 +20,7 @@
         * Volley
     * Basic Component
         * [Unique For Android ](https://github.com/tangyong3g/Android-Road/wiki/Unique-Identify-for-Android)
+        * [Fragment](https://github.com/tangyong3g/Android-Road/wiki/Fragment)
     * DisplayMetrics
     * WallpaperManager
     * cache
