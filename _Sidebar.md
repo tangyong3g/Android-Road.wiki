@@ -11,6 +11,7 @@
         * Graphic Double Cache
         * View save
         * Canvas
+        * 图片高效显示
     * Thread
         * Looper
         * Handler
