@@ -26,8 +26,8 @@
     * performence threads
     * other 
         * base device info 
-    * Best practice for performance
-    *+Optimizing for battery reduce
+    * Bpractice for performance
+       * Optimizing for battery reduce
 *  [[OpenGL ES |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Libgdx |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Component |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
