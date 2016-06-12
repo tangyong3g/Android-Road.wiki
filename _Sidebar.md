@@ -23,8 +23,9 @@
         * [Unique For Android ](https://github.com/tangyong3g/Android-Road/wiki/Unique-Identify-for-Android)
         * [Fragment](https://github.com/tangyong3g/Android-Road/wiki/Fragment)
     * fragment
-    * Best practice for performence threads
-    * device basic information
+    * performence threads
+    * other 
+        * base device info 
 *  [[OpenGL ES |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Libgdx |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[Component |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
