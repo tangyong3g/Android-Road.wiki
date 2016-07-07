@@ -26,6 +26,7 @@
     * performence threads
     * other 
         * base device info 
+        * [[Create folder/file |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
     * Bpractice for performance
        * [[Battery reduce |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[OpenGL ES |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
