@@ -26,7 +26,7 @@
     * performence threads
     * other 
         * base device info 
-        * [[Create folder/file |https://github.com/tangyong3g/Android-Road/wiki/%E5%9C%A8SDCard%E4%B8%AD%E5%88%9B%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9%E5%92%8C%E6%96%87%E4%BB%B6]]
+        * [[Create folder/file |https://github.com/tangyong3g/Android-Road/wiki/Create-file-folder-in-SdCard]]
     * Bpractice for performance
        * [[Battery reduce |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
 *  [[OpenGL ES |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
