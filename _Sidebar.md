@@ -4,6 +4,7 @@
     * MemoInfo
         * Memory Testing
     * Graphic
+        * Canvans and bitmap
         * Blending
         * Blur
         * View save
