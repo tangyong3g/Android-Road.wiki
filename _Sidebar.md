@@ -4,7 +4,7 @@
     * MemoInfo
         * Memory Testing
     * Graphic
-        * [[Canvans and bitmap |https://github.com/tangyong3g/Android-Road/wiki/Plan-for-2016]]
+        * [[Canvans and bitmap |https://github.com/tangyong3g/Android-Road/wiki/Canvas-and-Drawables]]
         * Blending
         * Blur
         * View save
