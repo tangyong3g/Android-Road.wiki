@@ -1,0 +1,1 @@
+![Map](https://launcherfreegp.firebaseapp.com/img/AndroidMap.bmp)
